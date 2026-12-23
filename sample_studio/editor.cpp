@@ -24,8 +24,8 @@
 //
 // Every choice a device run has not confirmed is under "Assumptions", each in
 // one place, so it can be reversed alone.
-#include <opxy/sample_studio.hpp>
-#include <opxy/page_header.hpp>
+#include <opxy/extension/SampleStudio.hpp>
+#include <opxy/ui/PageHeader.hpp>
 #include "studio_dsp.hpp"
 #include "panel.hpp"
 

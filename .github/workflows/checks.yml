@@ -11,9 +11,8 @@ on:
 permissions:
   contents: read
 env:
-  # The SDK with the sample_studio capability, until it is part of etcetc000/open-xy staging.
-  OPEN_XY_REPOSITORY: mmockett/open-xy
-  OPEN_XY_REF: sdk/sample-studio-capability
+  OPEN_XY_REPOSITORY: etcetc000/open-xy
+  OPEN_XY_REF: e7097bbcaa525cb4422cd9380c1b9857d55a7843
 jobs:
   checks:
     runs-on: ubuntu-latest

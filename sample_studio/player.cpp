@@ -17,9 +17,9 @@
 // The block plays either at unity and the file's rate, after the dry signal and both send
 // returns, before the master compressor and volume. Nothing touches the track or the key.
 // Each firmware fact the player rests on is under "Assumptions" below.
-#include <opxy/sample_studio.hpp>
-#include <opxy/audio.hpp>
-#include <opxy/q31.hpp>
+#include <opxy/extension/SampleStudio.hpp>
+#include <opxy/hardware/AudioFormat.hpp>
+#include <opxy/math/Q31.hpp>
 #include "bake.hpp"
 #include "studio_dsp.hpp"
 
