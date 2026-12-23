@@ -4,8 +4,8 @@
 // semantics, bounce phase 1's TPDF dither, and a copy, not a dither, when the
 // gain is unity. On the device, editor.cpp and player.cpp use it.
 #pragma once
-#include <opxy/q31.hpp>
-#include <opxy/types.hpp>
+#include <opxy/math/Q31.hpp>
+#include <opxy/core/Types.hpp>
 
 namespace opxy { namespace sample_bake {
 

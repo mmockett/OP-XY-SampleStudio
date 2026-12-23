@@ -1,8 +1,8 @@
 // Sample Studio: a sample editor in the OP-XY's sample library. The editor (editor.cpp) takes the
 // library's keys and screen through the SDK's sample_studio sites; the player (player.cpp) plays
 // the edit on the audio board, after the master EQ. Both use only opxy/sample_studio.hpp.
-#include <opxy/extension.hpp>
-#include <opxy/sample_studio.hpp>
+#include <opxy/extension/Extension.hpp>
+#include <opxy/extension/SampleStudio.hpp>
 #include "editor.cpp"
 #include "player.cpp"
 
