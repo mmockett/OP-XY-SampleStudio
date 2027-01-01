@@ -1,0 +1,1 @@
+Shift + Sample opens the library. Highlight a sample. On a sampler press M1 to edit, or Shift + M1 on a drum sampler or multisampler. Use M1-M4 for pages, press an encoder to switch rows and audition on the keys before saving.
